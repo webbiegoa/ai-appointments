@@ -1,0 +1,25 @@
+{
+  "name": "llm-appointments",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "test": "tsx src/tests/smoke.test.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.67.1",
+    "pino": "^9.4.0",
+    "redis": "^5.9.0",
+    "sqlite3": "^5.1.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "tsx": "^4.16.0",
+    "typescript": "^5.6.3"
+  }
+}
